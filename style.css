@@ -1,6 +1,9 @@
 table { 
-  color: blue;
-background-color: yellow;
+  color: white;
+background-image:url("https://i.pinimg.com/originals/93/80/6e/93806e1f03bbc5a2ef358b0128e0263e.gif");
   border: 4px double red;
   font-size: 50px;
+}
+td {
+    border: 6px solid rgb(255, 0, 0);
 }

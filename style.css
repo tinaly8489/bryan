@@ -2,4 +2,5 @@ table {
   color: blue;
 background-color: yellow;
   border: 4px double red;
+  font-size: 50px;
 }
